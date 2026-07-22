@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tic Tac Toe</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Form modal -->
+    <div id="modalOverlay">
+        <div id="modalNombres">
+            <h2>¿Quien juega?</h2>
+            <input type="text" id="inputNombre1" placeholder="Nombre jugador 1 (X)" />
+            <input type="text" id="inputNombre2" placeholder="Nombre jugador 2 (O)" />
+            <button id="btnIniciarPartida">Iniciar partida</button>
+        </div>
+    </div>
+
+    <!-- Juego -->
+    <h1>Tic Tac Toe</h1>
+    <div id="board"></div>
+    <p id="mensaje">¡Bienvenidos! Que empiece la partida</p>
+    <button id="btnResetearPartida">Reiniciar partida</button>
+    <script src="index.js"></script>
+</body>
+
+</html>
